@@ -12,6 +12,7 @@ const STATIC_LAST_MODIFIED = "2026-11-11";
 const pairedPaths: Array<{ en: string; es: string }> = [
   { en: "/", es: "/es" },
   { en: "/cash-offer", es: "/es/oferta-en-efectivo" },
+  { en: "/sell-house-fast-phoenix", es: "/es/vender-casa-rapido-phoenix" },
   { en: "/stop-foreclosure", es: spanishForeclosurePath },
   { en: "/take-over-payments", es: "/es/tomar-los-pagos" },
   { en: "/about", es: "/es/nosotros" },

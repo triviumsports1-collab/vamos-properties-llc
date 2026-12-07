@@ -1454,6 +1454,169 @@ export const areasEs: Record<string, AreaEs> = {
       },
     ],
   },
+  maryvale: {
+    description:
+      "Venda su casa en Maryvale tal como está, de casas de bloque de los 50 y 60 a casas rentadas con inquilino, o hable con Vamos sobre una hipoteca atrasada.",
+    heroLine:
+      "Casas de bloque de los 50, cocheras convertidas, casas heredadas y casas rentadas con inquilino. Tal como están, sin arreglar nada antes.",
+    opening:
+      "Maryvale es parte de la ciudad de Phoenix, pero casi todos en el Valle la llaman por su nombre. Se planeó en los años 50 como una comunidad completa para familias jóvenes, y las casas de esa época ya tienen 60 y 70 años.",
+    fact: "Maryvale es una de las villas urbanas de Phoenix, así que una venta de fideicomisario de una casa en Maryvale se registra en el Registrador del condado de Maricopa y no puede hacerse antes del día 91 después de registrar el aviso.",
+    paragraphs: [
+      "Compramos casas en Maryvale tal como están: casas de bloque originales, casas con la cochera o el garaje convertidos en cuarto, y casas rentadas con el inquilino adentro.",
+      "Muchas casas de Maryvale han sido de la misma familia por décadas. Cuando un papá fallece o se muda a una residencia de cuidado, la casa pasa a hijos que viven en otro lado y no piensan regresar. Podemos comprarla con los muebles adentro.",
+      "Las casas viejas pueden tener plomería original, paneles eléctricos antiguos, enfriadores de agua y ampliaciones sin permiso. Nada de eso impide que la veamos. Cambia el precio, no si compramos.",
+    ],
+    situations: [
+      {
+        title: "La casa de los papás donde nadie piensa vivir",
+        body: "Muchas casas de Maryvale han sido de una familia por décadas. Cuando pasa a la siguiente generación, podemos comprarla con las cosas adentro.",
+      },
+      {
+        title: "Una casa rentada que necesita más de lo que deja la renta",
+        body: "Las casas rentadas más viejas pueden necesitar techo, plomería o aire nuevo al mismo tiempo. Compramos con el inquilino adentro.",
+      },
+      {
+        title: "Atrasado con los pagos",
+        body: "Si está atrasado pero todavía no hay aviso, hay tiempo para comparar opciones. Si ya se registró un aviso, díganos la fecha.",
+      },
+      {
+        title: "Una ampliación que nunca tuvo permiso",
+        body: "Cuartos en el garaje, cocheras cerradas y ampliaciones atrás son comunes aquí. Las tomamos en cuenta en el precio en lugar de pedirle que saque permisos o las quite.",
+      },
+    ],
+    neighborhoods: [
+      {
+        name: "Las subdivisiones originales de John F. Long",
+        note: "Casas de bloque de los 50 y 60. El techo, la plomería y la electricidad son las primeras preguntas.",
+      },
+      {
+        name: "Alrededor de Desert Sky Mall y la Avenida 75",
+        note: "Calles con muchas casas viejas, muchas rentadas. Podemos comprar con el inquilino adentro.",
+      },
+      {
+        name: "Cerca del Maryvale Baseball Park y la Avenida 51",
+        note: "Casas de mediados de siglo cerca del centro de la villa. Son comunes las casas heredadas y de muchos años.",
+      },
+      {
+        name: "Hacia la Avenida 99",
+        note: "Casas de finales de los 60 y los 70, cuando se construyó más al oeste. A veces un poco más grandes, con las mismas preguntas.",
+      },
+    ],
+    localNotes: [
+      {
+        title: "Parte de Phoenix",
+        body: "Maryvale es una villa urbana de Phoenix. Servicios de la ciudad, registros del condado y las mismas reglas de venta de fideicomisario.",
+      },
+      {
+        title: "Sistemas viejos",
+        body: "Las casas de los 50 a los 70 pueden tener plomería o electricidad original. Díganos qué se cambió y cuándo, si lo sabe.",
+      },
+      {
+        title: "El mismo reloj del condado",
+        body: "Un aviso sobre una casa en Maryvale se registra en el Registrador del condado de Maricopa, y el mínimo de 91 días es el mismo.",
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Maryvale es una ciudad aparte?",
+        answer:
+          "No. Maryvale es una de las villas urbanas de la ciudad de Phoenix. Su escritura, sus impuestos y cualquier venta de fideicomisario pasan por el condado de Maricopa, igual que en el resto de Phoenix.",
+      },
+      {
+        question: "¿Compran casas viejas en Maryvale que necesitan mucho trabajo?",
+        answer:
+          "Sí. Plomería original, paneles viejos, un techo cansado o una ampliación sin permiso se toman en cuenta en el precio. No tiene que arreglar nada antes.",
+      },
+      {
+        question: "¿Cobran por hacer una oferta?",
+        answer: "No. No hay costo por preguntar ni si dice que no.",
+      },
+    ],
+  },
+  tolleson: {
+    description:
+      "Venda su casa en Tolleson tal como está, de casas viejas en el centro del pueblo a subdivisiones nuevas con código postal 85353, o hable con Vamos sobre una hipoteca atrasada.",
+    heroLine:
+      "Casas viejas en el centro, subdivisiones nuevas con dirección 85353 y casas rentadas cerca de los centros de trabajo de la I-10. Tal como están.",
+    opening:
+      "Tolleson es una ciudad pequeña de unas seis millas cuadradas entre Phoenix y Avondale. Empezó como zona agrícola en 1912 y hoy está rodeada de bodegas y centros de distribución sobre la I-10, con casas viejas cerca del centro y subdivisiones nuevas alrededor.",
+    fact: "Muchas casas con dirección postal de Tolleson y código 85353 en realidad están en la ciudad de Phoenix o en terreno del condado. La compañía de títulos se guía por la parcela, así que díganos la dirección y revisamos cuál es su caso.",
+    paragraphs: [
+      "Compramos casas en Tolleson tal como están, de casas viejas cerca de la calle Van Buren a casas nuevas en calles con HOA.",
+      "El centro del pueblo tiene casas que han sido de familias por generaciones, y muchas ahora están heredadas o rentadas. Las subdivisiones de alrededor se construyeron casi todas en los 2000 en adelante, y muchos de esos préstamos se refinanciaron o modificaron. Díganos lo que debe y si hay un segundo préstamo.",
+      "Cerca de las autopistas y los centros de distribución, algunos dueños se mudan por trabajo, y algunas casas se rentan a gente que trabaja cerca. Podemos comprar con el inquilino adentro.",
+    ],
+    situations: [
+      {
+        title: "Una casa heredada en el pueblo viejo",
+        body: "Algunas casas de Tolleson han sido de una familia por generaciones. Podemos comprarle a la herencia cuando alguien tenga la autoridad para firmar.",
+      },
+      {
+        title: "Un préstamo de los 2000 que nunca se puso al día",
+        body: "Algunas casas nuevas de la zona se compraron o refinanciaron en un punto alto. Revisamos el primer préstamo y cualquier segundo antes de dar un número.",
+      },
+      {
+        title: "Una casa rentada con inquilino",
+        body: "Muchas casas aquí se rentan a gente que trabaja cerca. Podemos comprar con el contrato vigente.",
+      },
+      {
+        title: "Mudanza por trabajo",
+        body: "Un trabajo nuevo o un traslado puede significar vender en una fecha. Díganos la fecha y le diremos con honestidad si el título puede cumplirla.",
+      },
+    ],
+    neighborhoods: [
+      {
+        name: "El centro original cerca de Van Buren y la Avenida 91",
+        note: "Casas más viejas y pequeñas, muchas veces de muchos años o heredadas. Las reparaciones y quién está en el título son las primeras preguntas.",
+      },
+      {
+        name: "Subdivisiones nuevas al sur de Van Buren",
+        note: "Casas de los 2000 en adelante en calles con HOA. Los préstamos recientes y las cuotas salen primero.",
+      },
+      {
+        name: "Direcciones de Tolleson dentro de Phoenix",
+        note: "Muchas direcciones 85353 están en la ciudad de Phoenix. La venta funciona igual. Solo cambia la ciudad en la factura de impuestos.",
+      },
+      {
+        name: "Casas rentadas",
+        note: "Muchas casas aquí están rentadas. Podemos comprar con el contrato vigente y asumirlo.",
+      },
+    ],
+    localNotes: [
+      {
+        title: "Ciudad de Tolleson o Phoenix",
+        body: "El código postal 85353 cruza límites de ciudad. El número de parcela decide qué impuestos de ciudad aplican. La venta es la misma.",
+      },
+      {
+        title: "Calles con HOA",
+        body: "Las subdivisiones nuevas casi siempre tienen HOA. Díganos su nombre. La compañía de títulos pide el saldo y los papeles de reventa.",
+      },
+      {
+        title: "El mismo reloj del condado",
+        body: "Tolleson está en el condado de Maricopa. El aviso se registra ahí y el mínimo de 91 días es el mismo.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Mi dirección dice Tolleson, pero mi factura de impuestos dice Phoenix. ¿Cuál es?",
+        answer:
+          "Puede ser cualquiera. El código postal 85353 cubre la ciudad de Tolleson y partes de Phoenix y del condado. La compañía de títulos se guía por el número de parcela, y una venta de contado funciona igual en cada caso.",
+      },
+      {
+        question: "¿Compran casas viejas en el centro de Tolleson?",
+        answer: "Sí. Techos, plomería y ampliaciones viejas se toman en cuenta en el precio, y no tiene que arreglar ni vaciar la casa antes.",
+      },
+      {
+        question: "¿Compran cerca de la I-10 y los centros de distribución?",
+        answer: "Sí. Envíe la dirección. La ubicación cambia el precio, no si compramos.",
+      },
+      {
+        question: "¿Cobran por hacer una oferta?",
+        answer: "No. No hay costo por preguntar ni si dice que no.",
+      },
+    ],
+  },
 };
 
 export function getAreaEs(slug: string): AreaEs | undefined {

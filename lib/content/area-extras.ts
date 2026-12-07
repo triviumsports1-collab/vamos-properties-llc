@@ -1035,6 +1035,100 @@ export const areaExtras: Record<string, AreaExtras> = {
       },
     ],
   },
+  maryvale: {
+    heroLine:
+      "1950s block homes, converted carports, inherited houses and rentals with a tenant. As-is, with no repairs first.",
+    situations: [
+      {
+        title: "A parent's house nobody plans to move into",
+        body: "Many Maryvale homes have been in one family for decades. When the house passes to the next generation, we can buy it with the belongings still inside.",
+      },
+      {
+        title: "A rental that needs more than the rent covers",
+        body: "Older Maryvale rentals can need a roof, plumbing or a new AC at the same time. We buy with the tenant in place.",
+      },
+      {
+        title: "Behind on the payments",
+        body: "If you are behind but there is no notice yet, there is still time to compare options. If a notice is recorded, tell us the date on it.",
+      },
+      {
+        title: "An addition that was never permitted",
+        body: "Garage rooms, enclosed carports and back additions are common here. We price them in instead of asking you to permit or tear them out.",
+      },
+    ],
+    localNotes: [
+      {
+        title: "Part of Phoenix",
+        body: "Maryvale is a Phoenix urban village. City services, county records, the same trustee sale rules.",
+      },
+      {
+        title: "Older systems",
+        body: "Houses built in the 1950s to 70s may have original plumbing or electrical. Tell us what was updated and when, if you know.",
+      },
+      {
+        title: "Same county clock",
+        body: "A notice on a Maryvale house is recorded with the Maricopa County Recorder, and the 91-day minimum is the same.",
+      },
+    ],
+    moreFaqs: [
+      {
+        question: "Is there a Spanish version of this page?",
+        answer: "Yes. This page has a full Spanish version, and the offer form works in Spanish too.",
+      },
+      {
+        question: "How soon will someone call me?",
+        answer:
+          "Our specialists call during business hours, 8:00 a.m. to 7:00 p.m., seven days. If you send the address after that, we call the next morning.",
+      },
+    ],
+  },
+  tolleson: {
+    heroLine:
+      "Older homes in the town core, newer subdivisions with an 85353 address, and rentals near the I-10 job centers. As-is.",
+    situations: [
+      {
+        title: "An inherited house in the old town",
+        body: "Some Tolleson houses have been in a family for generations. We can buy from the estate once someone has the authority to sign.",
+      },
+      {
+        title: "A 2000s loan that never caught up",
+        body: "Some newer Tolleson-area houses were bought or refinanced at a high point. We look at the first and any second loan before we name a number.",
+      },
+      {
+        title: "A rental with a tenant in it",
+        body: "Many houses here are rented to people who work nearby. We can buy with the lease in place.",
+      },
+      {
+        title: "Moving for work",
+        body: "A new job or a transfer can mean selling on a date. Tell us the date and we will say honestly whether title can meet it.",
+      },
+    ],
+    localNotes: [
+      {
+        title: "City of Tolleson or Phoenix",
+        body: "The 85353 ZIP code crosses city lines. The parcel number decides which city's taxes apply. The sale is the same.",
+      },
+      {
+        title: "HOA streets",
+        body: "Newer subdivisions usually have an HOA. Tell us its name. The title company orders the payoff and resale paperwork.",
+      },
+      {
+        title: "Same county clock",
+        body: "Tolleson is in Maricopa County. A notice is recorded there, and the 91-day minimum is the same.",
+      },
+    ],
+    moreFaqs: [
+      {
+        question: "Do you buy near the I-10 and the distribution centers?",
+        answer: "Yes. Send the address. Location changes the price, not whether we buy.",
+      },
+      {
+        question: "How soon will someone call me?",
+        answer:
+          "Our specialists call during business hours, 8:00 a.m. to 7:00 p.m., seven days. If you send the address after that, we call the next morning.",
+      },
+    ],
+  },
 };
 
 export function getAreaExtras(slug: string): AreaExtras | undefined {

@@ -85,7 +85,7 @@ export const situations: Situation[] = [
       },
       {
         title: "The small-estate path for a house",
-        body: "Arizona allows an affidavit for real property instead of full probate when the estate's Arizona real property is under the limit in A.R.S. § 14-3971, which is $300,000 for deaths on or after September 26, 2025, and at least six months have passed since the death.",
+        body: "Arizona allows an affidavit for real property instead of full probate when the estate's Arizona real property is under the limit in A.R.S. § 14-3971, which is $300,000 of Arizona real property after subtracting liens for affidavits filed on or after September 26, 2025, and at least six months have passed since the death.",
       },
       {
         title: "The loan does not have to be paid off just because the owner died",
@@ -133,8 +133,9 @@ export const situations: Situation[] = [
       },
     ],
     related: [
+      { href: "/sell/probate", label: "Already in probate? Selling as personal representative" },
+      { href: "/sell/vacant-house", label: "Is the house sitting empty?" },
       { href: "/guides/life-events", label: "Guide: divorce, probate, or a job loss" },
-      { href: "/guides/cash-sale", label: "Guide: how a cash sale works" },
       { href: "/stop-foreclosure", label: "Behind on the estate's mortgage?" },
     ],
   },
@@ -897,6 +898,566 @@ export const situations: Situation[] = [
       { href: "/stop-foreclosure", label: "Also behind on the mortgage?" },
       { href: "/sell/behind-on-property-taxes", label: "Behind on property taxes too?" },
       { href: "/guides/cash-sale", label: "Guide: how a cash sale works" },
+    ],
+  },
+  {
+    slug: "mobile-home",
+    label: "Mobile or manufactured home",
+    title: "Sell a Mobile Home in Phoenix for Cash",
+    description:
+      "Sell a mobile or manufactured home in Maricopa County for cash, in a park or on your own land. How MVD titles, park approval, and unpaid taxes work in Arizona.",
+    eyebrow: "Mobile and manufactured homes in Arizona",
+    h1: "Sell a mobile home for cash, in a park or on your own land.",
+    heroLine:
+      "Banks and most buyers' lenders shy away from mobile homes, especially older ones. We buy them as they are, sort out the title paperwork with you, and pay cash.",
+    blurb: "A mobile home in a park, or a manufactured home on its own lot.",
+    intro: [
+      "Selling a mobile home in Arizona is not quite like selling a house. The first question is not the price. It is what kind of property the home is on paper.",
+      "If the home sits in a park or on land you do not own, it is usually titled through ADOT's Motor Vehicle Division, a lot like a car, and taxed as personal property. If it sits on your own land and an affidavit of affixture was recorded, it is real estate and sells with the land by deed. Some homes are somewhere in between because the paperwork was never finished. We check which one you have before we talk numbers.",
+      "After that, the condition matters less than you might expect. Soft floors, an old roof, a swamp cooler that quit, a home built before the 1976 HUD code: we buy it as it is, and you do not have to fix or empty it first. Patrick and Jaime buy mobile homes across the Valley, including the parks in Mesa, Phoenix, Glendale, and El Mirage and on acreage at the edges of the county.",
+    ],
+    fact: {
+      text: "A mobile home that is permanently affixed to land the owner holds becomes real property once an affidavit of affixture is recorded with the county recorder (A.R.S. § 42-15203). Until then, its title stays with ADOT's Motor Vehicle Division.",
+      note: "Not sure which you have? The Maricopa County Assessor lists mobile homes as personal property or as part of a parcel. We can look it up with you.",
+    },
+    problems: [
+      {
+        title: "Lenders will not finance it",
+        body: "Many buyers need a loan, and many lenders will not lend on an older mobile home or one in a park. That leaves cash buyers, and a smaller pool of them.",
+      },
+      {
+        title: "The park has to approve the buyer",
+        body: "In a park, the landlord can reserve the right to approve the person who buys your home as a tenant. That can slow a private sale or end it. We handle the park application ourselves.",
+      },
+      {
+        title: "A missing or wrong title",
+        body: "The title is lost, it is still in a parent's or an ex's name, or a lien from an old loan was never released. We work through the MVD paperwork with you instead of walking away.",
+      },
+      {
+        title: "Back taxes, lot rent, or repairs",
+        body: "Unpaid personal property taxes stay attached to the home's record, and the park may be owed lot rent. Both can be paid from the sale so they do not follow you.",
+      },
+    ],
+    steps: [
+      {
+        title: "Tell us about the home",
+        body: "The address or park and space number, the year and size if you know them, whose name is on the title, and whether the land is yours or rented.",
+      },
+      {
+        title: "Get a cash number",
+        body: "Our specialists look at the home and the paperwork, then give you a price with the math behind it, including any taxes, lot rent, or liens that have to be paid.",
+      },
+      {
+        title: "Sign over the title and get paid",
+        body: "For a titled home, we complete the MVD transfer with you. For a home that is part of the land, a Maricopa County title company closes it like a house. You pick the date.",
+      },
+    ],
+    rules: [
+      {
+        title: "Titled home or real estate",
+        body: "A home that is not affixed is titled through ADOT's Motor Vehicle Division, and a new owner has to title it within 15 days of buying it. An affixed home sells by deed with the land through a title company.",
+      },
+      {
+        title: "Park approval of the buyer",
+        body: "Under A.R.S. § 33-1452, a park cannot stop you from selling your home at the price you choose. It can reserve the right to approve the buyer as a tenant, and that approval may not be unreasonably withheld.",
+      },
+      {
+        title: "Taxes on the home",
+        body: "Delinquent taxes on a mobile home are posted to its motor vehicle record (A.R.S. § 42-19155), and a 504 tax clearance from the County Assessor is needed before a mobile home can be moved. Paying them at the sale clears both.",
+      },
+    ],
+    gather: [
+      "The title, or a copy, and whose name is on it",
+      "The year, make, size, and VIN or serial number, if you have them",
+      "Park name, space number, and the rental agreement, if it is in a park",
+      "The latest tax statement for the home",
+      "Any loan or lien on the home",
+      "Photos of the inside and outside, if it is easy",
+    ],
+    faqs: [
+      {
+        question: "Do you buy mobile homes that are in a park?",
+        answer:
+          "Yes. We buy homes in parks and on private land. In a park we also apply to the park as the new owner, since the landlord can ask to approve the buyer.",
+      },
+      {
+        question: "Do you buy older mobile homes built before 1976?",
+        answer:
+          "Yes. Homes built before the HUD code took effect in June 1976 are hard to finance, which is exactly why owners call a cash buyer. The age is part of the price, not a reason to say no.",
+      },
+      {
+        question: "I cannot find the title. Can I still sell?",
+        answer:
+          "Often, yes. A lost title can usually be replaced through ADOT's Motor Vehicle Division by the owner on record. If the owner on record has died, the paperwork depends on the estate. Tell us what you have and we will walk through it with you.",
+      },
+      {
+        question: "Can I sell the mobile home and the land together?",
+        answer:
+          "Yes. If you own both, we can buy them together. If the home was affixed with a recorded affidavit, it is already part of the land and sells by deed through a title company.",
+      },
+      {
+        question: "What if I owe taxes or lot rent?",
+        answer:
+          "Tell us the amounts. Unpaid taxes and what the park is owed can be paid from the sale price, so you do not have to pay them before you sell.",
+      },
+      {
+        question: "Do I need to move out my belongings or fix anything?",
+        answer:
+          "No. Take what you want, leave the rest, and do not fix anything. The price accounts for the condition.",
+      },
+    ],
+    related: [
+      { href: "/sell/as-is", label: "Selling a house that needs repairs" },
+      { href: "/sell/land", label: "Selling the land too?" },
+      { href: "/sell/inherited-house", label: "Inherited the mobile home?" },
+    ],
+  },
+  {
+    slug: "land",
+    label: "Land or vacant lot",
+    title: "Sell Land or a Vacant Lot in Arizona for Cash",
+    description:
+      "Sell a vacant lot or acreage in Maricopa County for cash. What Arizona's affidavit of disclosure, legal access, water, and back taxes mean for a land sale.",
+    eyebrow: "Land and vacant lots in Arizona",
+    h1: "Sell land or a vacant lot without waiting for the right buyer.",
+    heroLine:
+      "Raw land can sit on the market for a long time, and the taxes keep coming. We buy lots and acreage for cash, including parcels with no utilities, rough access, or back taxes.",
+    blurb: "A vacant lot, desert acreage, or a parcel you inherited and never used.",
+    intro: [
+      "Land is a quieter kind of sale. Nobody lives on it, so there is no rush until there is: a tax bill that has gone unpaid, an estate that needs to close, or a lot bought years ago for a house that was never built.",
+      "The hard part is that land buyers ask questions houses do not raise. Is there legal access? Can it get power and water? Can a building permit be pulled? What is the zoning? In the unincorporated parts of Maricopa County, Arizona law puts many of those answers into a sworn affidavit the seller has to give the buyer before closing.",
+      "We look at those answers with you and make an offer that already accounts for them. That includes infill lots inside Phoenix, Mesa, and Glendale, and acreage out toward Buckeye, Tonopah, Wittmann, New River, and Rio Verde.",
+    ],
+    fact: {
+      text: "When five or fewer parcels of land that are not subdivided are sold in an unincorporated area of a county, the seller has to give the buyer an affidavit of disclosure at least seven days before the transfer and record it with the deed (A.R.S. § 33-422).",
+      note: "The buyer then has five days to cancel after receiving it, so an honest, complete affidavit protects the sale. We help you fill it in from county records.",
+    },
+    problems: [
+      {
+        title: "Taxes with nothing coming in",
+        body: "A vacant parcel still gets a property tax bill every year. If it goes unpaid, the county can sell a tax lien on it, and the debt grows with interest.",
+      },
+      {
+        title: "No access, power, or water",
+        body: "Many desert parcels have no recorded legal access, no utility lines nearby, and no well. Most retail buyers walk away. We price those things in instead.",
+      },
+      {
+        title: "You live far away",
+        body: "Owners in other states often have never seen the lot. You do not need to visit. We can look at it, send photos, and close by mail with a title company.",
+      },
+      {
+        title: "Inherited or shared with others",
+        body: "Land often passes through families and ends up with several owners. Everyone on the deed has to sign, and we can show each owner the same offer.",
+      },
+    ],
+    steps: [
+      {
+        title: "Send the parcel number or address",
+        body: "The Assessor's parcel number (APN) is enough to start. Tell us the size, any back taxes you know of, and who is on the deed.",
+      },
+      {
+        title: "Get a cash offer for the land as it is",
+        body: "Our specialists check zoning, access, utilities, flood maps, and tax records, then send a price with the reasons behind it.",
+      },
+      {
+        title: "Close with a title company",
+        body: "A Maricopa County title company prepares the deed, records the disclosure affidavit if one is required, pays any back taxes, and sends you the rest. You can sign remotely.",
+      },
+    ],
+    rules: [
+      {
+        title: "The affidavit of disclosure",
+        body: "For unsubdivided land in an unincorporated area, the seller must disclose things like legal access, utilities, water, zoning, and whether the parcel was split legally (A.R.S. § 33-422). It is signed under oath and recorded with the deed.",
+      },
+      {
+        title: "Splitting land has limits",
+        body: "Dividing land into six or more lots under 36 acres is a subdivision under state law, with extra rules. If a parcel came from an earlier split, the county may need to confirm the split before a building permit is issued.",
+      },
+      {
+        title: "Back taxes and tax liens",
+        body: "Unpaid taxes on land work like unpaid taxes on a house: the county can sell a tax lien, and the lien holder can later try to foreclose. A sale pays the taxes from the price at closing.",
+      },
+    ],
+    gather: [
+      "The Assessor's parcel number (APN) or the legal description",
+      "The deed, and the names of everyone on it",
+      "The latest property tax bill, and any notice about unpaid taxes",
+      "Anything you know about access roads, power, water, or a well",
+      "Any survey, lot split paperwork, or HOA documents",
+      "Any loan or lien on the land",
+    ],
+    faqs: [
+      {
+        question: "Do you buy land with no road, power, or water?",
+        answer:
+          "Yes. Those things affect the price, not whether we buy. Tell us what you know and we will check the county records for the rest.",
+      },
+      {
+        question: "Do I have to visit the property to sell it?",
+        answer:
+          "No. Many land owners live out of state. A title company can send the documents for you to sign with a notary near you, and the money is wired after closing.",
+      },
+      {
+        question: "What is the Arizona affidavit of disclosure?",
+        answer:
+          "It is a sworn form the seller of unsubdivided land in an unincorporated area gives the buyer before closing. It covers access, utilities, water, zoning, and the legality of any land split. We help you complete it from public records.",
+      },
+      {
+        question: "The land has back taxes. Can I still sell it?",
+        answer:
+          "Yes. The title company pays the taxes from the sale price at closing. If a tax lien was sold, it is paid off the same way, so the buyer gets clear title.",
+      },
+      {
+        question: "Several family members own the land. How does that work?",
+        answer:
+          "Everyone on the deed has to sign. If an owner has died, the estate has to sort out who signs for that share first. We can show every owner the same offer and the same math.",
+      },
+      {
+        question: "Do you buy lots inside the city too?",
+        answer:
+          "Yes. We buy small infill lots in cities like Phoenix, Mesa, and Glendale as well as acreage in the unincorporated county.",
+      },
+    ],
+    related: [
+      { href: "/sell/behind-on-property-taxes", label: "Behind on the property taxes?" },
+      { href: "/sell/mobile-home", label: "A mobile home on the land?" },
+      { href: "/sell/inherited-house", label: "Inherited the property?" },
+    ],
+  },
+  {
+    slug: "probate",
+    label: "House in probate",
+    title: "Sell a House in Probate in Arizona for Cash",
+    description:
+      "Selling a house in probate in Maricopa County? What a personal representative can sign, when a court must confirm a sale, and how a cash sale helps close it.",
+    eyebrow: "Personal representatives in Arizona",
+    h1: "Sell a house in probate once the court gives you the authority.",
+    heroLine:
+      "You have been named personal representative, or you are about to be. The house is the biggest asset in the estate, and it is also the one that keeps costing money. Here is how a sale fits into the probate.",
+    blurb: "You are the personal representative and the estate has to sell the house.",
+    intro: [
+      "This page is for the person handling the estate: the personal representative, sometimes called the executor. If you are an heir still sorting out whether probate is even needed, start with our inherited house page instead.",
+      "Most Maricopa County probates are informal. An application goes to the probate registrar at the Superior Court, and once the court appoints you and issues letters, you have the power to act for the estate. In an unsupervised administration, that includes selling the house, without a separate court order for the sale.",
+      "We buy the house as it is, from the estate, with the personal representative signing. The title company records the deed, pays the mortgage, liens, and closing costs from the price, and sends what is left to the estate account, so you can pay the estate's bills and distribute the rest the way the will or the law says.",
+    ],
+    fact: {
+      text: "An Arizona personal representative is allowed to sell estate real property for cash or credit (A.R.S. § 14-3715). Only in supervised administration does every real property sale need court confirmation (A.R.S. § 14-3504).",
+      note: "The title company will ask for a certified copy of your letters, dated recently. Get a few copies from the Clerk of the Superior Court when you are appointed.",
+    },
+    problems: [
+      {
+        title: "Carrying costs while the estate is open",
+        body: "The mortgage, taxes, insurance, HOA dues, and utilities keep running while the estate is open. Selling sooner can stop those costs coming out of what the heirs receive.",
+      },
+      {
+        title: "Heirs who want different things",
+        body: "As personal representative you owe a duty to all of them. A written cash offer with the math laid out is something every heir can look at and check.",
+      },
+      {
+        title: "A house nobody has the time to fix",
+        body: "Estate houses often need work that was put off for years. You do not have to manage contractors from another city or front money the estate does not have.",
+      },
+      {
+        title: "Creditors and the claim period",
+        body: "Creditors get a set time to file claims, and the estate has to pay valid claims before it distributes everything. A sale turns the house into cash the estate can use for that.",
+      },
+    ],
+    steps: [
+      {
+        title: "Tell us where the probate stands",
+        body: "Whether you are appointed yet, the case number if you have one, who is on the deed, and what is owed on the house.",
+      },
+      {
+        title: "Get a written number for the house as it is",
+        body: "Our specialists walk the house and send an offer with the math behind it, so you can share it with the heirs and the estate's attorney.",
+      },
+      {
+        title: "Close with your letters",
+        body: "A Maricopa County title company checks your authority, prepares a personal representative's deed, pays the loan and liens, and sends the rest to the estate.",
+      },
+    ],
+    rules: [
+      {
+        title: "Who can sign the deed",
+        body: "Once appointed and given letters, the personal representative signs for the estate. Before that, nobody can sign for the person who died, so the appointment is the first milestone for a sale.",
+      },
+      {
+        title: "Notice to creditors",
+        body: "The personal representative publishes a notice, and creditors generally have four months after the first publication to present claims (A.R.S. § 14-3801). Valid claims are paid before the estate is distributed.",
+      },
+      {
+        title: "When probate is not needed",
+        body: "A beneficiary deed, joint ownership with survivorship, or a small-estate affidavit (A.R.S. § 14-3971, up to $300,000 of Arizona real property net of liens, six months after death) can pass the house without a full probate.",
+      },
+    ],
+    gather: [
+      "Your letters of appointment, or the probate case number",
+      "A copy of the will, if there is one",
+      "The latest mortgage statement and any other loans on the house",
+      "Property tax and HOA statements",
+      "The names of the heirs or beneficiaries",
+      "The estate attorney's contact, if you have one",
+    ],
+    faqs: [
+      {
+        question: "Can I sell a house while probate is still open in Arizona?",
+        answer:
+          "Yes. Once the court appoints you and issues letters, a personal representative in an unsupervised administration can sell estate real property without a separate court order. In supervised administration, the sale needs court confirmation.",
+      },
+      {
+        question: "Do all the heirs have to agree to the sale?",
+        answer:
+          "The personal representative signs, not every heir. You still owe all of them a duty to act in the estate's best interest, and many personal representatives share the offer with the heirs before accepting. If an heir objects, talk to the estate's attorney.",
+      },
+      {
+        question: "Can you buy the house before I am appointed?",
+        answer:
+          "We can look at the house and give you a number before then, so you know where you stand. The sale itself can only close once someone has the legal authority to sign.",
+      },
+      {
+        question: "Does the estate have to wait for the creditor period to end?",
+        answer:
+          "Not to sell. The four-month claim period mostly affects when the estate can safely distribute money to heirs. The sale can close earlier, with the money held in the estate account.",
+      },
+      {
+        question: "The house still has a mortgage. What happens to it?",
+        answer:
+          "The title company pays the mortgage off from the sale price at closing, along with any liens and property taxes owed. The estate receives what is left.",
+      },
+      {
+        question: "Do we have to empty the house first?",
+        answer:
+          "No. The family can take what matters and leave the rest. We handle what is left after closing.",
+      },
+    ],
+    related: [
+      { href: "/sell/inherited-house", label: "Not sure probate is needed? Inherited house" },
+      { href: "/sell/as-is", label: "The house needs work" },
+      { href: "/guides/life-events", label: "Guide: selling after a life event" },
+    ],
+  },
+  {
+    slug: "behind-on-mortgage",
+    label: "Behind on mortgage payments",
+    title: "Behind on Mortgage Payments in Phoenix? Sell Early",
+    description:
+      "Behind on mortgage payments in Maricopa County? What happens before a foreclosure can start, your lender options, and when a cash sale makes sense.",
+    eyebrow: "Behind on the mortgage in Arizona",
+    h1: "Behind on the mortgage, but no foreclosure notice yet?",
+    heroLine:
+      "This is the stage with the most options and the most time. Your lender has rules it must follow before a foreclosure can start. Use those months to decide, not to wait.",
+    blurb: "One to four missed payments, late fees, and calls from the lender.",
+    intro: [
+      "Missing a mortgage payment does not mean a foreclosure tomorrow. For most home loans, federal servicing rules give you a stretch of time before the lender can even start the process, and Arizona adds another 90 days or more once a trustee sale is noticed.",
+      "That time is valuable. It is when a repayment plan, a forbearance, or a loan modification is most likely to work, and when a sale can still leave money in your pocket instead of in late fees and legal costs. If a Notice of Trustee's Sale is already on the door, go straight to our foreclosure page instead.",
+      "If keeping the house is realistic, call your servicer first, and we will say so. If it is not, we can buy the house as it is, pay off the loan at closing, and close on a date that comes well before any sale date.",
+    ],
+    fact: {
+      text: "For most home loans, the servicer cannot make the first notice or filing for a foreclosure until the loan is more than 120 days delinquent (12 C.F.R. § 1024.41(f)).",
+      note: "The servicer also has to send a written notice about your options by about the 45th day of delinquency (12 C.F.R. § 1024.39). Read it. It lists who to call.",
+    },
+    problems: [
+      {
+        title: "Late fees and the payment gap",
+        body: "Each missed month adds a late fee, and the amount needed to catch up grows. After a few months, one paycheck is rarely enough to close the gap.",
+      },
+      {
+        title: "Calls and letters every week",
+        body: "Lenders are required to reach out. The calls are stressful, but they are also the doorway to the lender's loss mitigation options. Ask what is available in writing.",
+      },
+      {
+        title: "Other debts behind too",
+        body: "When the mortgage falls behind, property taxes, HOA dues, or a second loan often do too. A sale can pay all of them at one closing.",
+      },
+      {
+        title: "Not knowing what the house is worth now",
+        body: "If you owe close to what the house is worth, the options change. We show you the numbers so you can tell whether a sale leaves anything after the payoff.",
+      },
+    ],
+    steps: [
+      {
+        title: "Tell us how far behind you are",
+        body: "The address, the lender, how many payments are missed, any letters you have received, and whether you have applied for help.",
+      },
+      {
+        title: "Compare your options side by side",
+        body: "Our specialists show you a cash price, the estimated payoff, and what would be left, next to what catching up or a modification might look like.",
+      },
+      {
+        title: "Close before the clock runs out",
+        body: "If you sell, a Maricopa County title company gets the payoff from your lender, pays it at closing, and the loan is done. You pick a date that works.",
+      },
+    ],
+    rules: [
+      {
+        title: "The 120-day window",
+        body: "Federal rules generally keep a servicer from starting a foreclosure until you are more than 120 days behind. Applying for loss mitigation during that time can add more protection.",
+      },
+      {
+        title: "Arizona trustee sales",
+        body: "Most Arizona home loans use a deed of trust, so foreclosure usually happens outside court. Once a Notice of Trustee's Sale is recorded, the sale can be held no sooner than 90 days later.",
+      },
+      {
+        title: "You can reinstate or sell until the end",
+        body: "Arizona lets you reinstate the loan by paying what is past due until 5:00 p.m. on the last business day before the trustee sale (A.R.S. § 33-813). A sale that pays the loan off works up to that point too.",
+      },
+    ],
+    gather: [
+      "The latest mortgage statement",
+      "Any letters from the lender or servicer",
+      "A reinstatement or payoff figure, if you have one",
+      "A second mortgage or home equity line, if any",
+      "Property tax and HOA statements",
+      "Names of everyone on the deed and the loan",
+    ],
+    faqs: [
+      {
+        question: "How many payments can I miss before foreclosure starts in Arizona?",
+        answer:
+          "For most home loans, federal rules keep the servicer from starting the foreclosure process until you are more than 120 days behind. After a Notice of Trustee's Sale is recorded, Arizona requires at least 90 more days before the sale.",
+      },
+      {
+        question: "Should I call my lender or sell?",
+        answer:
+          "Call your lender first if you want to keep the house and your income can support the payment. A repayment plan or modification may work. Selling makes sense when the payment is no longer realistic and the house has enough value to pay off the loan.",
+      },
+      {
+        question: "Can I sell my house if I am behind on payments?",
+        answer:
+          "Yes. The title company gets a payoff from your lender that includes the missed payments and fees, and pays it from the sale price at closing.",
+      },
+      {
+        question: "Will selling now protect my credit?",
+        answer:
+          "The missed payments already reported stay on your report. A sale that pays the loan off avoids a completed foreclosure on top of them, which is usually far more damaging.",
+      },
+      {
+        question: "What if I owe more than the house is worth?",
+        answer:
+          "Then a regular cash sale may not cover the payoff. Your lender may consider a short sale, or a payment takeover may fit. We will tell you which, if any, makes sense.",
+      },
+      {
+        question: "Can I stay in the house until closing?",
+        answer:
+          "Yes. You live there until closing, and we agree on the closing date with you.",
+      },
+    ],
+    related: [
+      { href: "/stop-foreclosure", label: "Already have a trustee sale date?" },
+      { href: "/take-over-payments", label: "Owe close to what it is worth?" },
+      { href: "/guides/trustee-sale", label: "Guide: after a Notice of Trustee's Sale" },
+    ],
+  },
+  {
+    slug: "vacant-house",
+    label: "Vacant house",
+    title: "Sell a Vacant House in Phoenix for Cash",
+    description:
+      "Own an empty house in Maricopa County? The insurance, code, and break-in risks of a vacant property, and how to sell it as-is for cash, even from out of state.",
+    eyebrow: "Vacant houses in the Valley",
+    h1: "Sell a vacant house before it turns into a second job.",
+    heroLine:
+      "Nobody lives there, but the bills, the yard, the summer heat, and the worry about who might get in all still need someone. We buy empty houses as they are, and you do not have to fly in.",
+    blurb: "An empty house you are paying for: moved out, inherited, or between tenants.",
+    intro: [
+      "Houses end up empty for ordinary reasons. An owner moves to assisted living. A job moves the family to another state. A tenant leaves and the place needs too much work to rent again. An inherited house sits while the family decides.",
+      "An empty house in the Valley is harder to look after than people expect. The yard dries out, the pool turns green, a monsoon storm finds the weak spot in the roof, and a dark house on a busy street can attract break-ins or people staying without permission.",
+      "We buy vacant houses as they are, from owners here or anywhere else. You do not have to clean it out, turn the utilities back on for showings, or manage repairs from a distance. A title company can send you the papers to sign where you live.",
+    ],
+    fact: {
+      text: "Many homeowner insurance policies limit coverage for some losses, like vandalism or water damage, once a house has been vacant for a set period, often 30 to 60 days. The exact rule is in your policy.",
+      note: "Read the vacancy or unoccupancy section of your policy, or ask your agent whether you need a vacant home policy while it is empty.",
+    },
+    problems: [
+      {
+        title: "Insurance that may not cover it",
+        body: "A vacancy clause can leave the most common vacant home problems, like vandalism or a slow leak, uncovered. A vacant home policy costs more.",
+      },
+      {
+        title: "People getting in",
+        body: "Break-ins and people staying without permission are a real risk with empty houses. Removing someone who claims they live there can take time.",
+      },
+      {
+        title: "Code and HOA notices",
+        body: "Overgrown weeds, a green pool, or an open window can draw a city code enforcement notice or HOA fines while you are not there to see it.",
+      },
+      {
+        title: "You live far away",
+        body: "Managing repairs, cleanouts, or showings from another state is slow and expensive. We can handle the walkthrough and send you photos and the offer.",
+      },
+    ],
+    steps: [
+      {
+        title: "Tell us about the house",
+        body: "The address, how long it has been empty, why, whether utilities are on, and what is owed on it. You do not need to be there.",
+      },
+      {
+        title: "We look and send a number",
+        body: "We arrange access, walk the house, and send you photos and a written cash offer with the math behind it.",
+      },
+      {
+        title: "Close from wherever you are",
+        body: "A Maricopa County title company can send the papers to a notary near you, pays the loan and any liens, and wires you the rest.",
+      },
+    ],
+    rules: [
+      {
+        title: "Someone in the house without permission",
+        body: "In Arizona, a person with no right to be there may be trespassing, and police can be called. If they claim to be a tenant, an eviction case may be needed. We can buy the house with that situation still open.",
+      },
+      {
+        title: "Property maintenance codes",
+        body: "Phoenix and other Valley cities have property maintenance and blight rules that apply to empty houses too. Notices and fines can turn into liens if they are ignored, and those are paid at closing.",
+      },
+      {
+        title: "Property taxes still come due",
+        body: "Taxes are due whether or not anyone lives there. If the house is no longer your primary residence, ask the County Assessor whether its classification changes. Unpaid taxes are paid from the sale.",
+      },
+    ],
+    gather: [
+      "The address and how long it has been vacant",
+      "Whether the power and water are on",
+      "A way for us to get in: a lockbox, a neighbor, or a key holder",
+      "The latest mortgage statement, if there is a loan",
+      "Property tax, HOA, and any city notices",
+      "Names of everyone on the deed",
+    ],
+    faqs: [
+      {
+        question: "Can I sell a vacant house without coming to Arizona?",
+        answer:
+          "Yes. We can walk the house without you, send photos, and the title company can send the documents to a notary near you. The money is wired after closing.",
+      },
+      {
+        question: "Do the utilities have to be on?",
+        answer:
+          "No. It helps for a walkthrough, but we buy houses with the power and water off.",
+      },
+      {
+        question: "Someone is living in the house without permission. Will you still buy it?",
+        answer:
+          "Often, yes. Tell us what you know. We price the situation in and can buy the house with it unresolved. If the person claims to be a tenant, talk to an attorney about the right way to remove them.",
+      },
+      {
+        question: "The house has code violations or HOA fines. Is that a problem?",
+        answer:
+          "No. We buy with open notices. Any fines or liens are paid from the sale at closing.",
+      },
+      {
+        question: "Do I need to clean it out first?",
+        answer:
+          "No. Take what you want and leave the rest. Cleanout is our job after closing.",
+      },
+      {
+        question: "It was a rental. Do you buy it with the damage the tenant left?",
+        answer:
+          "Yes. Damage, missing appliances, and repairs come out of the price, not out of your time.",
+      },
+    ],
+    related: [
+      { href: "/sell/rental-property", label: "Was it a rental?" },
+      { href: "/sell/inherited-house", label: "Inherited the house?" },
+      { href: "/sell/relocation", label: "Moved out of state?" },
     ],
   },
 ];

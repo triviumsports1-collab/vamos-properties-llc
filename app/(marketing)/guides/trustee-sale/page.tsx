@@ -210,7 +210,8 @@ export default async function TrusteeSaleGuidePage() {
             <h3 className="text-xl font-semibold text-ink">List everyone who must sign</h3>
             <p className="mt-2 leading-7 text-muted">
               A spouse, an heir, or a co-owner who has moved out can still be required at title. Finding them late is how a date
-              gets missed. If the owner has died, see <GuideLink href="/sell/inherited-house">selling an inherited house</GuideLink>.
+              gets missed. If the owner has died, see <GuideLink href="/sell/inherited-house">selling an inherited house</GuideLink>{" "}
+              or, once a personal representative is appointed, <GuideLink href="/sell/probate">selling a house in probate</GuideLink>.
             </p>
           </li>
           <li>

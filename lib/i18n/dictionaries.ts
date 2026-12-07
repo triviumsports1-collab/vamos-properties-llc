@@ -80,12 +80,18 @@ export const footerStrings: Record<Locale, {
       { href: "/sell/rental-property", label: "Rental with tenants" },
       { href: "/sell/as-is", label: "House that needs repairs" },
       { href: "/sell/relocation", label: "Moving or relocating" },
+      { href: "/sell/mobile-home", label: "Mobile or manufactured home" },
+      { href: "/sell/land", label: "Land or vacant lot" },
+      { href: "/sell/probate", label: "House in probate" },
+      { href: "/sell/behind-on-mortgage", label: "Behind on mortgage payments" },
+      { href: "/sell/vacant-house", label: "Vacant house" },
     ],
     langHeading: "En español",
     disclaimer:
       "Asking for an offer does not obligate you to sell. A cash price is usually below a listed price because the house is bought as-is and the closing costs are covered. Taking over payments can leave the loan in your name. Have a lawyer review anything you sign. This site is not legal advice.",
     links: [
       { href: "/cash-offer", label: "Get a cash offer" },
+      { href: "/sell-house-fast-phoenix", label: "Sell your house fast" },
       { href: "/stop-foreclosure", label: "Stop a foreclosure" },
       { href: "/take-over-payments", label: "Take over the payments" },
       { href: "/sell", label: "Situations we buy" },
@@ -110,6 +116,11 @@ export const footerStrings: Record<Locale, {
       { href: "/es/vender/casa-de-alquiler", label: "Casa de alquiler con inquilinos" },
       { href: "/es/vender/tal-como-esta", label: "Casa que necesita reparaciones" },
       { href: "/es/vender/mudanza", label: "Mudanza o reubicación" },
+      { href: "/es/vender/casa-movil", label: "Casa móvil o prefabricada" },
+      { href: "/es/vender/terreno", label: "Terreno o lote baldío" },
+      { href: "/es/vender/sucesion", label: "Casa en sucesión" },
+      { href: "/es/vender/atrasado-hipoteca", label: "Atrasado con la hipoteca" },
+      { href: "/es/vender/casa-vacia", label: "Casa vacía" },
     ],
     langHeading: "También en inglés",
     disclaimer:
@@ -117,6 +128,7 @@ export const footerStrings: Record<Locale, {
     links: [
       { href: "/es/ejecucion-hipotecaria", label: "Detener la ejecución hipotecaria" },
       { href: "/es/oferta-en-efectivo", label: "Oferta de contado" },
+      { href: "/es/vender-casa-rapido-phoenix", label: "Vender su casa rápido" },
       { href: "/es/tomar-los-pagos", label: "Tomar los pagos" },
       { href: "/es/vender", label: "Situaciones que compramos" },
       { href: "/es/nosotros", label: "Nosotros" },

@@ -54,7 +54,7 @@ export const areas: Area[] = [
       },
     ],
     zips: ["85009", "85015", "85017", "85031", "85033", "85035", "85040", "85041", "85042", "85044", "85048", "85051"],
-    nearby: ["glendale", "tempe", "avondale", "scottsdale", "laveen"],
+    nearby: ["glendale", "tempe", "avondale", "scottsdale", "laveen", "maryvale"],
     faqs: [
       {
         question: "Do you buy houses in west and south Phoenix?",
@@ -211,7 +211,7 @@ export const areas: Area[] = [
       },
     ],
     zips: ["85301", "85302", "85303", "85304", "85305", "85306", "85308"],
-    nearby: ["phoenix", "peoria", "avondale"],
+    nearby: ["phoenix", "peoria", "avondale", "maryvale"],
     faqs: [
       {
         question: "Can you help if the house is rented?",
@@ -463,7 +463,7 @@ export const areas: Area[] = [
       },
     ],
     zips: ["85323", "85392"],
-    nearby: ["phoenix", "goodyear", "laveen", "glendale"],
+    nearby: ["phoenix", "goodyear", "laveen", "glendale", "tolleson"],
     faqs: [
       {
         question: "What if my spouse has moved out?",
@@ -816,7 +816,7 @@ export const areas: Area[] = [
       },
     ],
     zips: ["85339"],
-    nearby: ["phoenix", "avondale", "goodyear"],
+    nearby: ["phoenix", "avondale", "goodyear", "tolleson"],
     faqs: [
       {
         question: "Is Laveen a separate city?",
@@ -827,6 +827,106 @@ export const areas: Area[] = [
         question: "Do you buy older Laveen properties with acreage?",
         answer:
           "Yes. Tell us about the well, irrigation, additions and any animals. We price them in rather than asking you to change anything first.",
+      },
+      {
+        question: "Is there a fee to get an offer?",
+        answer: "No. There is no fee to ask, and no fee if you say no.",
+      },
+    ],
+  },
+  {
+    slug: "maryvale",
+    name: "Maryvale",
+    description:
+      "Sell a Maryvale house as-is, from 1950s and 60s block homes to rentals with a tenant, or ask Vamos about a mortgage that is behind.",
+    opening:
+      "Maryvale is part of the City of Phoenix, but most people in the Valley still say the name on its own. It was planned in the 1950s as a complete community for young families, and the houses built then are now 60 and 70 years old.",
+    fact: "Maryvale is a Phoenix urban village, so a trustee sale on a Maryvale house is recorded with the Maricopa County Recorder and cannot be held before the 91st day after the notice is recorded.",
+    paragraphs: [
+      "We buy Maryvale houses as they are: original block homes, houses with converted carports and garage rooms, and rentals with a tenant still in them.",
+      "Many Maryvale houses have been in one family for decades. When a parent dies or moves to assisted living, the house often passes to children who live elsewhere and have no plan to move back. We can buy it with the furniture inside.",
+      "Older houses here can have original plumbing, older electrical panels, evaporative coolers, and additions that were never permitted. None of that stops us from looking. It changes the price, not whether we buy.",
+    ],
+    neighborhoods: [
+      {
+        name: "The original John F. Long subdivisions",
+        note: "Block ranch houses from the 1950s and 60s. Roofs, plumbing and electrical are the usual questions.",
+      },
+      {
+        name: "Around Desert Sky Mall and 75th Avenue",
+        note: "Dense streets of older houses, many rented. We can buy with the tenant in place.",
+      },
+      {
+        name: "Near Maryvale Baseball Park and 51st Avenue",
+        note: "Mid-century houses close to the village core. Inherited and long-held homes are common.",
+      },
+      {
+        name: "West toward 99th Avenue",
+        note: "Houses from the later 1960s and 70s as building moved west. Often a little larger, with the same as-is questions.",
+      },
+    ],
+    zips: ["85031", "85033", "85035", "85037"],
+    nearby: ["phoenix", "glendale", "tolleson", "avondale"],
+    faqs: [
+      {
+        question: "Is Maryvale a separate city?",
+        answer:
+          "No. Maryvale is one of the City of Phoenix's urban villages. Your deed, your taxes and any trustee sale go through Maricopa County, the same as anywhere else in Phoenix.",
+      },
+      {
+        question: "Do you buy older Maryvale houses that need a lot of work?",
+        answer:
+          "Yes. Original plumbing, old panels, a tired roof or an unpermitted addition are priced in. You do not have to fix anything first.",
+      },
+      {
+        question: "Is there a fee to get an offer?",
+        answer: "No. There is no fee to ask, and no fee if you say no.",
+      },
+    ],
+  },
+  {
+    slug: "tolleson",
+    name: "Tolleson",
+    description:
+      "Sell a Tolleson house as-is, from older homes in the town core to newer subdivisions with a 85353 address, or ask Vamos about a mortgage that is behind.",
+    opening:
+      "Tolleson is a small city of about six square miles between Phoenix and Avondale. It started as farm country in 1912 and now sits among warehouses and distribution centers along I-10, with older houses near the center and newer subdivisions around it.",
+    fact: "Many houses with a Tolleson mailing address and the 85353 ZIP code are actually in the City of Phoenix or nearby county land. The title company goes by the parcel, so tell us the address and we will check which one you have.",
+    paragraphs: [
+      "We buy Tolleson houses as they are, from older homes near Van Buren Street to newer houses on HOA streets.",
+      "The town core has houses that have been in families for generations, and many are now inherited or rented. The subdivisions around it were mostly built in the 2000s and later, and a lot of those loans were refinanced or modified since. Tell us what you owe and whether there is a second loan.",
+      "Close to the freeways and the distribution centers, some owners are moving for work, and some houses have been rented to people who work nearby. We can buy with the tenant in place.",
+    ],
+    neighborhoods: [
+      {
+        name: "The original town core near Van Buren and 91st Avenue",
+        note: "Older, smaller houses, often long-held or inherited. Repairs and who is on the title are the first questions.",
+      },
+      {
+        name: "Newer subdivisions south of Van Buren",
+        note: "2000s and later houses on HOA streets. Recent loans and association dues come up first.",
+      },
+      {
+        name: "Tolleson addresses in Phoenix",
+        note: "Many 85353 addresses are in the City of Phoenix. The sale works the same way. Only the city on the tax bill changes.",
+      },
+      {
+        name: "Rentals",
+        note: "Many houses here are rented. We can buy with the lease in place and take it over.",
+      },
+    ],
+    zips: ["85353"],
+    nearby: ["avondale", "phoenix", "maryvale", "laveen", "goodyear"],
+    faqs: [
+      {
+        question: "My address says Tolleson, but my tax bill says Phoenix. Which is it?",
+        answer:
+          "It can be either. The 85353 ZIP code covers the City of Tolleson and parts of Phoenix and county land. The title company goes by the parcel number, and a cash sale works the same way in each.",
+      },
+      {
+        question: "Do you buy older houses in the Tolleson town core?",
+        answer:
+          "Yes. Older roofs, plumbing and additions are priced in, and you do not need to fix or empty the house first.",
       },
       {
         question: "Is there a fee to get an offer?",

@@ -91,7 +91,7 @@ export const situationsEs: SituationEs[] = [
       },
       {
         title: "El camino de patrimonio pequeño para una casa",
-        body: "Arizona permite una declaración jurada para bienes inmuebles en lugar de una sucesión completa cuando los bienes inmuebles en Arizona están por debajo del límite de A.R.S. § 14-3971, que es de $300,000 para fallecimientos desde el 26 de septiembre de 2025, y han pasado al menos seis meses desde el fallecimiento.",
+        body: "Arizona permite una declaración jurada para bienes inmuebles en lugar de una sucesión completa cuando los bienes inmuebles en Arizona están por debajo del límite de A.R.S. § 14-3971, que es de $300,000 en bienes inmuebles de Arizona después de restar los gravámenes para declaraciones presentadas desde el 26 de septiembre de 2025, y han pasado al menos seis meses desde el fallecimiento.",
       },
       {
         title: "El préstamo no se vence solo porque el dueño falleció",
@@ -138,7 +138,12 @@ export const situationsEs: SituationEs[] = [
           "Sí. Muchos herederos nunca vienen a Arizona para esto. Las compañías de título normalmente pueden enviar un notario móvil o remoto para firmar, y nos vemos en la casa con quien tenga la llave.",
       },
     ],
-    related: [cashOffer, foreclosure, takeOver],
+    related: [
+      { href: "/es/vender/sucesion", label: "¿Ya está en sucesión? Vender como representante personal" },
+      { href: "/es/vender/casa-vacia", label: "¿La casa está vacía?" },
+      cashOffer,
+      foreclosure,
+    ],
   },
   {
     enSlug: "divorce",
@@ -889,6 +894,572 @@ export const situationsEs: SituationEs[] = [
       foreclosure,
       { href: "/es/vender/impuestos-atrasados", label: "¿También debe impuestos a la propiedad?" },
       cashOffer,
+    ],
+  },
+  {
+    enSlug: "mobile-home",
+    slug: "casa-movil",
+    updatedAt: "2026-12-07",
+    label: "Casa móvil o prefabricada",
+    title: "Vender una casa móvil en Phoenix al contado",
+    description:
+      "Venda una casa móvil o prefabricada en el condado de Maricopa al contado, en un parque o en su propio terreno. Cómo funcionan el título de la MVD, la aprobación del parque y los impuestos.",
+    eyebrow: "Casas móviles y prefabricadas en Arizona",
+    h1: "Venda su casa móvil al contado, en un parque o en su propio terreno.",
+    heroLine:
+      "Los bancos y la mayoría de los prestamistas evitan las casas móviles, sobre todo las más viejas. Nosotros las compramos tal como están, le ayudamos con el papeleo del título y pagamos de contado.",
+    blurb: "Una casa móvil en un parque, o una prefabricada en su propio lote.",
+    intro: [
+      "Vender una casa móvil en Arizona no es igual que vender una casa. La primera pregunta no es el precio, sino qué tipo de propiedad es la casa en los papeles.",
+      "Si la casa está en un parque o en un terreno que no es suyo, normalmente tiene un título de la División de Vehículos Motorizados (MVD) de ADOT, parecido al de un carro, y paga impuestos como propiedad personal. Si está en su propio terreno y se registró una declaración de fijación (affidavit of affixture), es bien raíz y se vende con el terreno mediante una escritura. Algunas casas quedan a medias porque el papeleo nunca se terminó. Revisamos cuál es su caso antes de hablar de números.",
+      "Después de eso, el estado de la casa importa menos de lo que cree. Pisos blandos, techo viejo, un enfriador que ya no sirve o una casa hecha antes del código HUD de 1976: la compramos tal como está, y no tiene que arreglarla ni vaciarla. Patrick y Jaime compran casas móviles en todo el Valle, incluidos los parques de Mesa, Phoenix, Glendale y El Mirage, y en terrenos en las orillas del condado.",
+    ],
+    fact: {
+      text: "Una casa móvil fijada de forma permanente a un terreno del mismo dueño se vuelve bien raíz cuando se registra una declaración de fijación con el registrador del condado (A.R.S. § 42-15203). Mientras tanto, su título sigue en la MVD de ADOT.",
+      note: "¿No sabe cuál es su caso? El Asesor del condado de Maricopa muestra si la casa está como propiedad personal o como parte de un lote. Podemos buscarlo con usted.",
+    },
+    problems: [
+      {
+        title: "Los bancos no la financian",
+        body: "Muchos compradores necesitan un préstamo, y muchos prestamistas no prestan para una casa móvil vieja o en un parque. Eso deja solo a compradores de contado, y son menos.",
+      },
+      {
+        title: "El parque tiene que aprobar al comprador",
+        body: "En un parque, el dueño puede reservarse el derecho de aprobar como inquilino a quien compre su casa. Eso puede atrasar o cancelar una venta privada. Nosotros hacemos la solicitud con el parque.",
+      },
+      {
+        title: "Un título perdido o a otro nombre",
+        body: "El título se perdió, sigue a nombre de un papá o de una expareja, o nunca se liberó un gravamen de un préstamo viejo. Revisamos el papeleo de la MVD con usted en lugar de retirarnos.",
+      },
+      {
+        title: "Impuestos, renta del lote o reparaciones",
+        body: "Los impuestos de propiedad personal sin pagar quedan en el registro de la casa, y el parque puede cobrar renta atrasada. Las dos cosas se pueden pagar con la venta para que no lo sigan.",
+      },
+    ],
+    steps: [
+      {
+        title: "Cuéntenos de la casa",
+        body: "La dirección o el parque y el número de espacio, el año y tamaño si los sabe, a nombre de quién está el título y si el terreno es suyo o rentado.",
+      },
+      {
+        title: "Reciba un número de contado",
+        body: "Nuestros especialistas revisan la casa y los papeles, y le dan un precio con las cuentas, incluidos los impuestos, la renta del lote o los gravámenes que haya que pagar.",
+      },
+      {
+        title: "Firme el título y reciba su dinero",
+        body: "Si la casa tiene título de la MVD, hacemos el traspaso con usted. Si es parte del terreno, una compañía de títulos del condado de Maricopa la cierra como una casa. Usted elige la fecha.",
+      },
+    ],
+    rules: [
+      {
+        title: "Casa con título o bien raíz",
+        body: "Una casa que no está fijada tiene título de la MVD de ADOT, y el nuevo dueño debe pasarla a su nombre dentro de los 15 días de la compra. Una casa fijada se vende con el terreno por escritura, con una compañía de títulos.",
+      },
+      {
+        title: "Aprobación del comprador en el parque",
+        body: "Según A.R.S. § 33-1452, el parque no puede impedirle vender su casa al precio que usted elija. Puede reservarse el derecho de aprobar al comprador como inquilino, pero no puede negarlo sin una razón válida.",
+      },
+      {
+        title: "Impuestos de la casa",
+        body: "Los impuestos atrasados de una casa móvil se anotan en su registro de vehículo (A.R.S. § 42-19155), y para mover una casa móvil se necesita el permiso 504 del Asesor del condado. Pagarlos con la venta resuelve las dos cosas.",
+      },
+    ],
+    gather: [
+      "El título, o una copia, y a nombre de quién está",
+      "El año, la marca, el tamaño y el número de serie (VIN), si los tiene",
+      "Nombre del parque, número de espacio y el contrato de renta, si está en un parque",
+      "El último estado de cuenta de impuestos de la casa",
+      "Cualquier préstamo o gravamen sobre la casa",
+      "Fotos de adentro y de afuera, si es fácil",
+    ],
+    faqs: [
+      {
+        question: "¿Compran casas móviles que están en un parque?",
+        answer:
+          "Sí. Compramos casas en parques y en terrenos privados. En un parque también hacemos la solicitud como nuevos dueños, porque el parque puede pedir aprobar al comprador.",
+      },
+      {
+        question: "¿Compran casas móviles hechas antes de 1976?",
+        answer:
+          "Sí. Las casas hechas antes de que entrara el código HUD en junio de 1976 son difíciles de financiar, y por eso los dueños buscan un comprador de contado. La edad se refleja en el precio, no es razón para decir que no.",
+      },
+      {
+        question: "No encuentro el título. ¿Igual puedo vender?",
+        answer:
+          "Muchas veces sí. El dueño que aparece en el registro normalmente puede pedir un título nuevo a la MVD de ADOT. Si ese dueño ya falleció, el papeleo depende de la herencia. Díganos qué tiene y lo revisamos con usted.",
+      },
+      {
+        question: "¿Puedo vender la casa móvil y el terreno juntos?",
+        answer:
+          "Sí. Si los dos son suyos, podemos comprarlos juntos. Si la casa ya se fijó con una declaración registrada, ya es parte del terreno y se vende por escritura con una compañía de títulos.",
+      },
+      {
+        question: "¿Y si debo impuestos o renta del lote?",
+        answer:
+          "Díganos cuánto. Los impuestos y lo que se le debe al parque se pueden pagar con el precio de venta, así no tiene que pagarlos antes de vender.",
+      },
+      {
+        question: "¿Tengo que sacar mis cosas o arreglar algo?",
+        answer:
+          "No. Llévese lo que quiera, deje lo demás y no arregle nada. El precio ya toma en cuenta el estado de la casa.",
+      },
+    ],
+    related: [
+      { href: "/es/vender/tal-como-esta", label: "Vender una casa que necesita reparaciones" },
+      { href: "/es/vender/terreno", label: "¿También vende el terreno?" },
+      { href: "/es/vender/casa-heredada", label: "¿Heredó la casa móvil?" },
+    ],
+  },
+  {
+    enSlug: "land",
+    slug: "terreno",
+    updatedAt: "2026-12-07",
+    label: "Terreno o lote baldío",
+    title: "Vender un terreno o lote en Arizona al contado",
+    description:
+      "Venda un lote baldío o un terreno en el condado de Maricopa al contado. Qué significan la declaración de divulgación de Arizona, el acceso legal, el agua y los impuestos atrasados.",
+    eyebrow: "Terrenos y lotes baldíos en Arizona",
+    h1: "Venda su terreno o lote sin esperar al comprador perfecto.",
+    heroLine:
+      "Un terreno puede pasar mucho tiempo en venta, y los impuestos siguen llegando. Compramos lotes y terrenos al contado, incluso sin servicios, con acceso difícil o con impuestos atrasados.",
+    blurb: "Un lote baldío, un terreno en el desierto o una parcela heredada que nunca usó.",
+    intro: [
+      "Vender un terreno es más tranquilo. Nadie vive ahí, así que no hay prisa hasta que la hay: un impuesto sin pagar, una herencia que hay que cerrar o un lote comprado hace años para una casa que nunca se construyó.",
+      "Lo difícil es que los compradores de terrenos hacen preguntas que una casa no tiene. ¿Hay acceso legal? ¿Puede tener luz y agua? ¿Se puede sacar un permiso de construcción? ¿Qué zonificación tiene? En las zonas no incorporadas del condado de Maricopa, la ley de Arizona pide que el vendedor ponga muchas de esas respuestas en una declaración jurada para el comprador antes del cierre.",
+      "Revisamos esas respuestas con usted y hacemos una oferta que ya las toma en cuenta. Eso incluye lotes dentro de Phoenix, Mesa y Glendale, y terrenos hacia Buckeye, Tonopah, Wittmann, New River y Rio Verde.",
+    ],
+    fact: {
+      text: "Cuando se venden cinco parcelas o menos de terreno no subdividido en una zona no incorporada de un condado, el vendedor debe dar al comprador una declaración de divulgación (affidavit of disclosure) al menos siete días antes del traspaso y registrarla con la escritura (A.R.S. § 33-422).",
+      note: "El comprador tiene cinco días para cancelar después de recibirla, así que una declaración honesta y completa protege la venta. Le ayudamos a llenarla con los registros del condado.",
+    },
+    problems: [
+      {
+        title: "Impuestos sin ningún ingreso",
+        body: "Un terreno vacío recibe una factura de impuestos cada año. Si no se paga, el condado puede vender un gravamen fiscal sobre él, y la deuda crece con intereses.",
+      },
+      {
+        title: "Sin acceso, luz ni agua",
+        body: "Muchos terrenos en el desierto no tienen acceso legal registrado, líneas de servicios cerca ni pozo. La mayoría de los compradores se retiran. Nosotros lo tomamos en cuenta en el precio.",
+      },
+      {
+        title: "Usted vive lejos",
+        body: "Muchos dueños en otros estados nunca han visto el lote. No necesita venir. Podemos verlo, mandarle fotos y cerrar por correo con una compañía de títulos.",
+      },
+      {
+        title: "Heredado o con varios dueños",
+        body: "Los terrenos pasan por las familias y terminan con varios dueños. Todos los que están en la escritura tienen que firmar, y podemos mostrarle a cada uno la misma oferta.",
+      },
+    ],
+    steps: [
+      {
+        title: "Mande el número de parcela o la dirección",
+        body: "El número de parcela del Asesor (APN) basta para empezar. Díganos el tamaño, los impuestos atrasados que conozca y quién está en la escritura.",
+      },
+      {
+        title: "Reciba una oferta de contado por el terreno tal como está",
+        body: "Nuestros especialistas revisan la zonificación, el acceso, los servicios, los mapas de inundación y los registros de impuestos, y le mandan un precio con las razones.",
+      },
+      {
+        title: "Cierre con una compañía de títulos",
+        body: "Una compañía de títulos del condado de Maricopa prepara la escritura, registra la declaración si se requiere, paga los impuestos atrasados y le manda el resto. Puede firmar a distancia.",
+      },
+    ],
+    rules: [
+      {
+        title: "La declaración de divulgación",
+        body: "En terrenos no subdivididos de zonas no incorporadas, el vendedor debe informar cosas como el acceso legal, los servicios, el agua, la zonificación y si la parcela se dividió legalmente (A.R.S. § 33-422). Se firma bajo juramento y se registra con la escritura.",
+      },
+      {
+        title: "Dividir un terreno tiene límites",
+        body: "Dividir un terreno en seis lotes o más de menos de 36 acres es una subdivisión según la ley estatal, con reglas adicionales. Si la parcela viene de una división anterior, el condado puede tener que confirmarla antes de dar un permiso de construcción.",
+      },
+      {
+        title: "Impuestos atrasados y gravámenes fiscales",
+        body: "Los impuestos sin pagar de un terreno funcionan igual que los de una casa: el condado puede vender un gravamen fiscal, y quien lo compra puede después intentar una ejecución. Una venta paga los impuestos con el precio al cierre.",
+      },
+    ],
+    gather: [
+      "El número de parcela del Asesor (APN) o la descripción legal",
+      "La escritura y los nombres de todos los que aparecen",
+      "La última factura de impuestos y cualquier aviso de impuestos sin pagar",
+      "Lo que sepa del camino de acceso, la luz, el agua o un pozo",
+      "Cualquier levantamiento topográfico, papeles de división del lote o documentos de la HOA",
+      "Cualquier préstamo o gravamen sobre el terreno",
+    ],
+    faqs: [
+      {
+        question: "¿Compran terrenos sin camino, luz ni agua?",
+        answer:
+          "Sí. Eso cambia el precio, no si compramos. Díganos lo que sabe y revisamos lo demás en los registros del condado.",
+      },
+      {
+        question: "¿Tengo que ir a ver el terreno para venderlo?",
+        answer:
+          "No. Muchos dueños de terrenos viven en otro estado. La compañía de títulos puede mandarle los papeles para firmar con un notario cerca de usted, y el dinero se transfiere después del cierre.",
+      },
+      {
+        question: "¿Qué es la declaración de divulgación de Arizona?",
+        answer:
+          "Es un formulario jurado que el vendedor de un terreno no subdividido en una zona no incorporada le da al comprador antes del cierre. Incluye el acceso, los servicios, el agua, la zonificación y si la división del terreno fue legal. Le ayudamos a llenarla con registros públicos.",
+      },
+      {
+        question: "El terreno debe impuestos. ¿Igual lo puedo vender?",
+        answer:
+          "Sí. La compañía de títulos paga los impuestos con el precio de venta al cierre. Si se vendió un gravamen fiscal, se paga de la misma forma, y el comprador recibe un título limpio.",
+      },
+      {
+        question: "Varios familiares son dueños del terreno. ¿Cómo funciona?",
+        answer:
+          "Todos los que están en la escritura tienen que firmar. Si uno de ellos falleció, primero hay que resolver en la herencia quién firma por esa parte. Podemos mostrarle a cada dueño la misma oferta y las mismas cuentas.",
+      },
+      {
+        question: "¿También compran lotes dentro de la ciudad?",
+        answer:
+          "Sí. Compramos lotes pequeños en ciudades como Phoenix, Mesa y Glendale, y también terrenos grandes en las zonas no incorporadas del condado.",
+      },
+    ],
+    related: [
+      { href: "/es/vender/impuestos-atrasados", label: "¿Debe impuestos a la propiedad?" },
+      { href: "/es/vender/casa-movil", label: "¿Hay una casa móvil en el terreno?" },
+      { href: "/es/vender/casa-heredada", label: "¿Heredó la propiedad?" },
+    ],
+  },
+  {
+    enSlug: "probate",
+    slug: "sucesion",
+    updatedAt: "2026-12-07",
+    label: "Casa en sucesión (probate)",
+    title: "Vender una casa en sucesión (probate) en Arizona",
+    description:
+      "¿Vende una casa durante una sucesión en el condado de Maricopa? Qué puede firmar el representante personal, cuándo la corte debe confirmar la venta y cómo una venta de contado ayuda a cerrar la herencia.",
+    eyebrow: "Representantes personales en Arizona",
+    h1: "Venda una casa en sucesión cuando la corte le dé la autoridad.",
+    heroLine:
+      "Lo nombraron representante personal, o está por pasar. La casa es el bien más grande de la herencia y también el que sigue costando dinero. Así es como una venta encaja en la sucesión.",
+    blurb: "Usted es el representante personal y la herencia tiene que vender la casa.",
+    intro: [
+      "Esta página es para quien maneja la herencia: el representante personal, a veces llamado albacea. Si usted es heredero y todavía no sabe si hace falta una sucesión, empiece mejor por nuestra página de casa heredada.",
+      "La mayoría de las sucesiones en el condado de Maricopa son informales. Se presenta una solicitud ante el registrador de sucesiones de la Corte Superior, y cuando la corte lo nombra y emite las cartas (letters), usted tiene el poder de actuar por la herencia. En una administración sin supervisión, eso incluye vender la casa sin una orden aparte de la corte.",
+      "Compramos la casa tal como está, a la herencia, con la firma del representante personal. La compañía de títulos registra la escritura, paga la hipoteca, los gravámenes y los costos de cierre con el precio, y manda lo que queda a la cuenta de la herencia, para que pueda pagar las deudas y repartir el resto como diga el testamento o la ley.",
+    ],
+    fact: {
+      text: "En Arizona, un representante personal puede vender los bienes inmuebles de la herencia al contado o a crédito (A.R.S. § 14-3715). Solo en una administración supervisada cada venta de bienes inmuebles necesita la confirmación de la corte (A.R.S. § 14-3504).",
+      note: "La compañía de títulos le pedirá una copia certificada y reciente de sus cartas. Pida varias copias al Secretario de la Corte Superior cuando lo nombren.",
+    },
+    problems: [
+      {
+        title: "Gastos mientras la herencia sigue abierta",
+        body: "La hipoteca, los impuestos, el seguro, la HOA y los servicios siguen corriendo mientras la herencia está abierta. Vender antes puede evitar que esos gastos salgan de lo que reciben los herederos.",
+      },
+      {
+        title: "Herederos que quieren cosas distintas",
+        body: "Como representante personal, usted tiene un deber con todos. Una oferta de contado por escrito, con las cuentas, es algo que cada heredero puede revisar.",
+      },
+      {
+        title: "Una casa que nadie tiene tiempo de arreglar",
+        body: "Las casas de una herencia muchas veces necesitan arreglos que se dejaron por años. No tiene que manejar contratistas desde otra ciudad ni adelantar dinero que la herencia no tiene.",
+      },
+      {
+        title: "Acreedores y el plazo para reclamar",
+        body: "Los acreedores tienen un tiempo fijo para presentar reclamos, y la herencia tiene que pagar los válidos antes de repartir todo. La venta convierte la casa en dinero para eso.",
+      },
+    ],
+    steps: [
+      {
+        title: "Díganos en qué va la sucesión",
+        body: "Si ya lo nombraron, el número de caso si lo tiene, quién está en la escritura y cuánto se debe de la casa.",
+      },
+      {
+        title: "Reciba un número por escrito por la casa tal como está",
+        body: "Nuestros especialistas ven la casa y le mandan una oferta con las cuentas, para que la comparta con los herederos y con el abogado de la herencia.",
+      },
+      {
+        title: "Cierre con sus cartas",
+        body: "Una compañía de títulos del condado de Maricopa revisa su autoridad, prepara la escritura del representante personal, paga el préstamo y los gravámenes y manda el resto a la herencia.",
+      },
+    ],
+    rules: [
+      {
+        title: "Quién puede firmar la escritura",
+        body: "Cuando lo nombran y le dan cartas, el representante personal firma por la herencia. Antes de eso nadie puede firmar por la persona que falleció, por eso el nombramiento es el primer paso para vender.",
+      },
+      {
+        title: "Aviso a los acreedores",
+        body: "El representante personal publica un aviso, y los acreedores, por lo general, tienen cuatro meses desde la primera publicación para presentar reclamos (A.R.S. § 14-3801). Los reclamos válidos se pagan antes de repartir la herencia.",
+      },
+      {
+        title: "Cuando no hace falta una sucesión",
+        body: "Una escritura de beneficiario, la propiedad conjunta con derecho de supervivencia o una declaración jurada de patrimonio pequeño (A.R.S. § 14-3971, hasta $300,000 de bienes inmuebles en Arizona después de restar las deudas, seis meses después del fallecimiento) pueden pasar la casa sin una sucesión completa.",
+      },
+    ],
+    gather: [
+      "Sus cartas de nombramiento, o el número de caso de la sucesión",
+      "Una copia del testamento, si existe",
+      "El último estado de cuenta de la hipoteca y cualquier otro préstamo",
+      "Los estados de cuenta de impuestos y de la HOA",
+      "Los nombres de los herederos o beneficiarios",
+      "El contacto del abogado de la herencia, si tiene uno",
+    ],
+    faqs: [
+      {
+        question: "¿Puedo vender una casa mientras la sucesión sigue abierta en Arizona?",
+        answer:
+          "Sí. Cuando la corte lo nombra y emite las cartas, un representante personal en una administración sin supervisión puede vender los bienes inmuebles sin una orden aparte. En una administración supervisada, la venta necesita la confirmación de la corte.",
+      },
+      {
+        question: "¿Todos los herederos tienen que estar de acuerdo?",
+        answer:
+          "Firma el representante personal, no cada heredero. Aun así, tiene el deber de actuar en el mejor interés de la herencia, y muchos representantes comparten la oferta con los herederos antes de aceptarla. Si un heredero se opone, hable con el abogado de la herencia.",
+      },
+      {
+        question: "¿Pueden comprar la casa antes de que me nombren?",
+        answer:
+          "Podemos ver la casa y darle un número antes, para que sepa dónde está parado. La venta solo puede cerrar cuando alguien tenga la autoridad legal para firmar.",
+      },
+      {
+        question: "¿La herencia tiene que esperar a que termine el plazo de los acreedores?",
+        answer:
+          "Para vender, no. El plazo de cuatro meses afecta sobre todo cuándo se puede repartir el dinero a los herederos sin riesgo. La venta puede cerrar antes y el dinero se queda en la cuenta de la herencia.",
+      },
+      {
+        question: "La casa todavía tiene hipoteca. ¿Qué pasa con ella?",
+        answer:
+          "La compañía de títulos paga la hipoteca con el precio de venta al cierre, junto con los gravámenes y los impuestos que se deban. La herencia recibe lo que queda.",
+      },
+      {
+        question: "¿Tenemos que vaciar la casa primero?",
+        answer:
+          "No. La familia puede llevarse lo importante y dejar lo demás. Nosotros nos encargamos de lo que quede después del cierre.",
+      },
+    ],
+    related: [
+      { href: "/es/vender/casa-heredada", label: "¿No sabe si hace falta sucesión? Casa heredada" },
+      { href: "/es/vender/tal-como-esta", label: "La casa necesita reparaciones" },
+      cashOffer,
+    ],
+  },
+  {
+    enSlug: "behind-on-mortgage",
+    slug: "atrasado-hipoteca",
+    updatedAt: "2026-12-07",
+    label: "Atrasado con la hipoteca",
+    title: "¿Atrasado con la hipoteca en Phoenix? Venda a tiempo",
+    description:
+      "¿Debe de uno a cuatro pagos de hipoteca en el condado de Maricopa? Qué pasa antes de que pueda empezar una ejecución, sus opciones con el banco y cuándo conviene una venta de contado.",
+    eyebrow: "Atrasado con la hipoteca en Arizona",
+    h1: "¿Atrasado con la hipoteca, pero todavía sin aviso de ejecución?",
+    heroLine:
+      "Esta es la etapa con más opciones y más tiempo. Su banco tiene reglas que seguir antes de empezar una ejecución. Use esos meses para decidir, no para esperar.",
+    blurb: "De uno a cuatro pagos atrasados, recargos y llamadas del banco.",
+    intro: [
+      "Atrasarse con un pago de la hipoteca no significa una ejecución mañana. En la mayoría de los préstamos de vivienda, las reglas federales le dan un tiempo antes de que el banco pueda siquiera empezar el proceso, y Arizona agrega 90 días o más una vez que se anuncia una venta del fiduciario.",
+      "Ese tiempo vale mucho. Es cuando un plan de pagos, un aplazamiento o una modificación del préstamo tienen más probabilidad de funcionar, y cuando una venta todavía puede dejarle dinero en vez de perderlo en recargos y costos legales. Si ya tiene un Aviso de Venta del Fiduciario en la puerta, vaya directo a nuestra página de ejecución hipotecaria.",
+      "Si quedarse con la casa es realista, llame primero a su banco, y se lo diremos. Si no lo es, podemos comprar la casa tal como está, pagar el préstamo al cierre y cerrar en una fecha mucho antes de cualquier venta.",
+    ],
+    fact: {
+      text: "En la mayoría de los préstamos de vivienda, el administrador del préstamo no puede hacer el primer aviso o trámite de ejecución hasta que el préstamo tenga más de 120 días de atraso (12 C.F.R. § 1024.41(f)).",
+      note: "El administrador también tiene que mandarle un aviso por escrito sobre sus opciones alrededor del día 45 de atraso (12 C.F.R. § 1024.39). Léalo: dice a quién llamar.",
+    },
+    problems: [
+      {
+        title: "Recargos y la diferencia que crece",
+        body: "Cada mes atrasado suma un recargo, y lo que necesita para ponerse al día crece. Después de unos meses, un cheque rara vez alcanza para cerrar la diferencia.",
+      },
+      {
+        title: "Llamadas y cartas cada semana",
+        body: "Los bancos tienen que comunicarse con usted. Las llamadas estresan, pero también son la puerta a las opciones de ayuda del banco. Pida por escrito qué hay disponible.",
+      },
+      {
+        title: "Otras deudas también atrasadas",
+        body: "Cuando la hipoteca se atrasa, muchas veces también los impuestos, la HOA o un segundo préstamo. Una venta puede pagar todo en un solo cierre.",
+      },
+      {
+        title: "No saber cuánto vale la casa hoy",
+        body: "Si debe casi lo que vale la casa, las opciones cambian. Le mostramos los números para que vea si una venta deja algo después de pagar el préstamo.",
+      },
+    ],
+    steps: [
+      {
+        title: "Díganos qué tan atrasado está",
+        body: "La dirección, el banco, cuántos pagos debe, las cartas que ha recibido y si ya pidió ayuda.",
+      },
+      {
+        title: "Compare sus opciones lado a lado",
+        body: "Nuestros especialistas le muestran un precio de contado, el saldo estimado y lo que le quedaría, junto a lo que costaría ponerse al día o una modificación.",
+      },
+      {
+        title: "Cierre antes de que se acabe el tiempo",
+        body: "Si vende, una compañía de títulos del condado de Maricopa pide el saldo a su banco, lo paga al cierre y el préstamo termina. Usted elige una fecha que le funcione.",
+      },
+    ],
+    rules: [
+      {
+        title: "La ventana de 120 días",
+        body: "Las reglas federales, por lo general, no dejan que el administrador empiece una ejecución hasta que tenga más de 120 días de atraso. Pedir ayuda durante ese tiempo puede darle más protección.",
+      },
+      {
+        title: "Las ventas del fiduciario en Arizona",
+        body: "La mayoría de los préstamos de vivienda en Arizona usan una escritura de fideicomiso, así que la ejecución casi siempre es fuera de la corte. Una vez registrado el Aviso de Venta del Fiduciario, la venta no puede ser antes de 90 días.",
+      },
+      {
+        title: "Puede ponerse al día o vender hasta el final",
+        body: "Arizona le permite reinstalar el préstamo pagando lo atrasado hasta las 5:00 p.m. del último día hábil antes de la venta del fiduciario (A.R.S. § 33-813). Una venta que paga el préstamo también funciona hasta ese momento.",
+      },
+    ],
+    gather: [
+      "El último estado de cuenta de la hipoteca",
+      "Las cartas del banco o del administrador del préstamo",
+      "Una cifra para ponerse al día o el saldo total, si la tiene",
+      "Un segundo préstamo o línea de crédito, si existe",
+      "Los estados de cuenta de impuestos y de la HOA",
+      "Los nombres de todos los que están en la escritura y en el préstamo",
+    ],
+    faqs: [
+      {
+        question: "¿Cuántos pagos puedo deber antes de que empiece la ejecución en Arizona?",
+        answer:
+          "En la mayoría de los préstamos de vivienda, las reglas federales no dejan que el administrador empiece el proceso hasta que tenga más de 120 días de atraso. Después de registrar el Aviso de Venta del Fiduciario, Arizona exige al menos 90 días más antes de la venta.",
+      },
+      {
+        question: "¿Llamo al banco o vendo?",
+        answer:
+          "Llame primero al banco si quiere quedarse con la casa y sus ingresos pueden con el pago. Un plan de pagos o una modificación pueden funcionar. Vender tiene sentido cuando el pago ya no es realista y la casa vale lo suficiente para pagar el préstamo.",
+      },
+      {
+        question: "¿Puedo vender mi casa si estoy atrasado con los pagos?",
+        answer:
+          "Sí. La compañía de títulos pide a su banco el saldo, que incluye los pagos atrasados y los recargos, y lo paga con el precio de venta al cierre.",
+      },
+      {
+        question: "¿Vender ahora protege mi crédito?",
+        answer:
+          "Los pagos atrasados que ya se reportaron se quedan en su reporte. Una venta que paga el préstamo evita una ejecución completa encima de eso, que suele dañar mucho más.",
+      },
+      {
+        question: "¿Y si debo más de lo que vale la casa?",
+        answer:
+          "Entonces una venta de contado normal puede no cubrir el saldo. Su banco puede considerar una venta corta, o tomar los pagos puede funcionar. Le diremos cuál tiene sentido, si alguna.",
+      },
+      {
+        question: "¿Puedo vivir en la casa hasta el cierre?",
+        answer:
+          "Sí. Usted vive ahí hasta el cierre, y acordamos la fecha con usted.",
+      },
+    ],
+    related: [foreclosure, takeOver, cashOffer],
+  },
+  {
+    enSlug: "vacant-house",
+    slug: "casa-vacia",
+    updatedAt: "2026-12-07",
+    label: "Casa vacía",
+    title: "Vender una casa vacía en Phoenix al contado",
+    description:
+      "¿Tiene una casa vacía en el condado de Maricopa? Los riesgos de seguro, de código y de robo de una casa sola, y cómo venderla tal como está al contado, aunque viva en otro estado.",
+    eyebrow: "Casas vacías en el Valle",
+    h1: "Venda su casa vacía antes de que se vuelva un segundo trabajo.",
+    heroLine:
+      "Nadie vive ahí, pero las cuentas, el jardín, el calor del verano y la preocupación de quién pueda entrar siguen necesitando a alguien. Compramos casas vacías tal como están, y no tiene que viajar.",
+    blurb: "Una casa vacía que usted sigue pagando: se mudó, la heredó o se fue el inquilino.",
+    intro: [
+      "Las casas se quedan vacías por razones comunes. Alguien se muda a una residencia de cuidado. Un trabajo lleva a la familia a otro estado. Un inquilino se va y la casa necesita demasiado para volver a rentarla. Una casa heredada espera mientras la familia decide.",
+      "Una casa vacía en el Valle es más difícil de cuidar de lo que parece. El jardín se seca, la alberca se pone verde, una tormenta del monzón encuentra el punto débil del techo, y una casa oscura en una calle transitada puede atraer robos o personas que se quedan sin permiso.",
+      "Compramos casas vacías tal como están, a dueños de aquí o de cualquier otro lugar. No tiene que vaciarla, prender los servicios para visitas ni manejar reparaciones a distancia. Una compañía de títulos puede mandarle los papeles para firmar donde usted vive.",
+    ],
+    fact: {
+      text: "Muchas pólizas de seguro de casa limitan la cobertura de algunas pérdidas, como vandalismo o daños por agua, cuando la casa lleva cierto tiempo vacía, muchas veces de 30 a 60 días. La regla exacta está en su póliza.",
+      note: "Lea la sección de casa vacía o desocupada de su póliza, o pregunte a su agente si necesita una póliza para casa vacía mientras tanto.",
+    },
+    problems: [
+      {
+        title: "Un seguro que tal vez no cubra",
+        body: "Una cláusula de casa vacía puede dejar sin cubrir los problemas más comunes, como vandalismo o una fuga lenta. Una póliza para casa vacía cuesta más.",
+      },
+      {
+        title: "Gente que entra",
+        body: "Los robos y las personas que se quedan sin permiso son un riesgo real en casas vacías. Sacar a alguien que dice vivir ahí puede tardar.",
+      },
+      {
+        title: "Avisos de la ciudad o de la HOA",
+        body: "Hierba crecida, una alberca verde o una ventana abierta pueden traer un aviso de la ciudad o multas de la HOA mientras usted no está para verlo.",
+      },
+      {
+        title: "Usted vive lejos",
+        body: "Manejar reparaciones, limpiezas o visitas desde otro estado es lento y caro. Nosotros podemos hacer la visita y mandarle fotos y la oferta.",
+      },
+    ],
+    steps: [
+      {
+        title: "Cuéntenos de la casa",
+        body: "La dirección, cuánto tiempo lleva vacía, por qué, si tiene servicios y cuánto se debe. No necesita estar ahí.",
+      },
+      {
+        title: "La vemos y le mandamos un número",
+        body: "Coordinamos el acceso, vemos la casa y le mandamos fotos y una oferta de contado por escrito con las cuentas.",
+      },
+      {
+        title: "Cierre desde donde esté",
+        body: "Una compañía de títulos del condado de Maricopa puede mandar los papeles a un notario cerca de usted, paga el préstamo y los gravámenes, y le transfiere el resto.",
+      },
+    ],
+    rules: [
+      {
+        title: "Alguien en la casa sin permiso",
+        body: "En Arizona, una persona sin derecho a estar ahí puede estar invadiendo, y se puede llamar a la policía. Si dice ser inquilino, puede hacer falta un caso de desalojo. Podemos comprar la casa con esa situación todavía abierta.",
+      },
+      {
+        title: "Códigos de mantenimiento",
+        body: "Phoenix y otras ciudades del Valle tienen reglas de mantenimiento que también aplican a casas vacías. Los avisos y las multas pueden volverse gravámenes si se ignoran, y esos se pagan al cierre.",
+      },
+      {
+        title: "Los impuestos siguen llegando",
+        body: "Los impuestos se deben viva o no alguien ahí. Si la casa ya no es su residencia principal, pregunte al Asesor del condado si cambia su clasificación. Los impuestos sin pagar se pagan con la venta.",
+      },
+    ],
+    gather: [
+      "La dirección y cuánto tiempo lleva vacía",
+      "Si la luz y el agua están prendidas",
+      "Una forma de entrar: caja de llaves, un vecino o alguien con llave",
+      "El último estado de cuenta de la hipoteca, si hay préstamo",
+      "Los estados de cuenta de impuestos, de la HOA y cualquier aviso de la ciudad",
+      "Los nombres de todos los que están en la escritura",
+    ],
+    faqs: [
+      {
+        question: "¿Puedo vender una casa vacía sin venir a Arizona?",
+        answer:
+          "Sí. Podemos ver la casa sin usted, mandarle fotos, y la compañía de títulos puede mandar los documentos a un notario cerca de usted. El dinero se transfiere después del cierre.",
+      },
+      {
+        question: "¿Tienen que estar prendidos los servicios?",
+        answer:
+          "No. Ayuda para la visita, pero compramos casas con la luz y el agua apagadas.",
+      },
+      {
+        question: "Alguien vive en la casa sin permiso. ¿Igual la compran?",
+        answer:
+          "Muchas veces sí. Díganos lo que sabe. Tomamos la situación en cuenta en el precio y podemos comprar la casa así. Si la persona dice ser inquilino, hable con un abogado sobre la forma correcta de sacarla.",
+      },
+      {
+        question: "La casa tiene violaciones de código o multas de la HOA. ¿Es un problema?",
+        answer:
+          "No. Compramos con avisos abiertos. Las multas o gravámenes se pagan con la venta al cierre.",
+      },
+      {
+        question: "¿Tengo que vaciarla primero?",
+        answer:
+          "No. Llévese lo que quiera y deje lo demás. Limpiarla es trabajo nuestro después del cierre.",
+      },
+      {
+        question: "Era una casa de alquiler. ¿La compran con los daños que dejó el inquilino?",
+        answer:
+          "Sí. Los daños, los aparatos que faltan y las reparaciones salen del precio, no de su tiempo.",
+      },
+    ],
+    related: [
+      { href: "/es/vender/casa-de-alquiler", label: "¿Era una casa de alquiler?" },
+      { href: "/es/vender/casa-heredada", label: "¿Heredó la casa?" },
+      { href: "/es/vender/mudanza", label: "¿Se mudó a otro estado?" },
     ],
   },
 ];

@@ -98,6 +98,7 @@ export default async function StopForeclosurePage() {
         <p className="mt-4 max-w-2xl leading-7 text-muted">
           The longer explanation is <Link href="/guides/trustee-sale" className="font-semibold text-link">what to do after a Notice of Trustee&apos;s Sale</Link>.
           If the loan can be paid off, the sale itself is a <Link href="/cash-offer" className="font-semibold text-link">cash offer</Link>.
+          No notice yet, just missed payments? Start with <Link href="/sell/behind-on-mortgage" className="font-semibold text-link">behind on mortgage payments</Link>.
         </p>
         <ol className="mt-10 grid gap-6 md:grid-cols-2">
           {timeline.map((item, index) => (

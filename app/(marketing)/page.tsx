@@ -213,6 +213,7 @@ export default async function HomePage() {
         <Comparison />
         <p className="mt-6 max-w-2xl leading-7 text-muted">
           The long version of the cash path is <Link href="/cash-offer" className="font-semibold text-link">how to get a cash offer</Link>.
+          On a deadline? See <Link href="/sell-house-fast-phoenix" className="font-semibold text-link">how to sell your house fast in Phoenix</Link>.
           If the date is the emergency, read <Link href="/stop-foreclosure" className="font-semibold text-link">what to do before a trustee sale</Link>.
         </p>
       </Section>

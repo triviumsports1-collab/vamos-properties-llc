@@ -29,6 +29,15 @@ export const enToEs: Record<string, string> = {
   "/sell/rental-property": "/es/vender/casa-de-alquiler",
   "/sell/as-is": "/es/vender/tal-como-esta",
   "/sell/relocation": "/es/vender/mudanza",
+  "/sell/behind-on-property-taxes": "/es/vender/impuestos-atrasados",
+  "/sell/house-with-solar-panels": "/es/vender/casa-con-paneles-solares",
+  "/sell/behind-on-hoa-dues": "/es/vender/cuotas-hoa-atrasadas",
+  "/sell/mobile-home": "/es/vender/casa-movil",
+  "/sell/land": "/es/vender/terreno",
+  "/sell/probate": "/es/vender/sucesion",
+  "/sell/behind-on-mortgage": "/es/vender/atrasado-hipoteca",
+  "/sell/vacant-house": "/es/vender/casa-vacia",
+  "/sell-house-fast-phoenix": "/es/vender-casa-rapido-phoenix",
 };
 
 /** Path prefixes that keep the rest of the URL when switching language. */
