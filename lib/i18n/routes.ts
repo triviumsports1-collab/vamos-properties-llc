@@ -58,9 +58,15 @@ function swapPrefix(path: string, from: string, to: string) {
   return null;
 }
 
-/** Spanish path → English equivalent (reverse of the map above) */
+/**
+ * Spanish path → English equivalent (reverse of the map above).
+ * Several English pages can share one Spanish page; the first one listed in `enToEs` wins,
+ * so keep each main page above the guides and blog that fall back to it.
+ */
 export const estoEn: Record<string, string> = Object.fromEntries(
-  Object.entries(enToEs).map(([en, es]) => [es, en]),
+  Object.entries(enToEs)
+    .reverse()
+    .map(([en, es]) => [es, en]),
 );
 
 /**
