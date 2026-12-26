@@ -27,8 +27,24 @@ function publicSiteUrl() {
 export const GOOGLE_VOICE_E164 = "+16028343983";
 export const GOOGLE_VOICE_DISPLAY = "(602) 834-3983";
 
-const jaimePhoneDisplay = process.env.NEXT_PUBLIC_PHONE_DISPLAY || GOOGLE_VOICE_DISPLAY;
-const jaimePhoneE164 = process.env.NEXT_PUBLIC_PHONE_E164 || GOOGLE_VOICE_E164;
+/**
+ * Phone numbers copied from Contacts or Google Voice often carry invisible formatting characters
+ * (U+202A and friends). Pasted into an env var, they end up in every tel: link and the JSON-LD.
+ */
+function cleanDisplay(value: string | undefined) {
+  return (value ?? "").replace(/\p{Cf}/gu, "").trim();
+}
+
+/** Normalizes any US format, e.g. "(602) 834-3983", to E.164. Returns "" when it is not a phone number. */
+function toE164(value: string | undefined) {
+  const cleaned = cleanDisplay(value);
+  const digits = digitsOnly(cleaned);
+  if (digits.length === 10 && !cleaned.startsWith("+")) return `+1${digits}`;
+  return digits.length >= 10 && digits.length <= 15 ? `+${digits}` : "";
+}
+
+const jaimePhoneDisplay = cleanDisplay(process.env.NEXT_PUBLIC_PHONE_DISPLAY) || GOOGLE_VOICE_DISPLAY;
+const jaimePhoneE164 = toE164(process.env.NEXT_PUBLIC_PHONE_E164) || GOOGLE_VOICE_E164;
 
 /**
  * `sms:` link with a pre-filled body. `?&body=` is the form both iOS and Android Messages
